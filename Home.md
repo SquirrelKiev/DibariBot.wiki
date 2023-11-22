@@ -1,1 +1,1 @@
-Welcome to the DibariBotNew wiki!
+Welcome to the Dibari wiki!
