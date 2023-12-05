@@ -1,1 +1,1 @@
-Welcome to the Dibari wiki!
+Welcome to the Dibari support wiki!
