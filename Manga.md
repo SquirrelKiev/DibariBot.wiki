@@ -1,6 +1,6 @@
 # Manga command
 
-Most of the manga command is pretty self-explanatory, so i'll keep this page short.
+TODO
 
 ## Supported URLs
 
