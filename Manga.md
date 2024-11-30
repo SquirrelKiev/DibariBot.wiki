@@ -4,7 +4,7 @@ TODO
 
 ## Supported URLs
 
-The listed URLs are not exhaustive, most standard permutations should be allowed (e.g. language tags). If I've missed one, feel free to file an issue in the GitHub, or reach out to me at `@enonibobble` on Discord.
+The listed URLs are not exhaustive, most standard permutations should be allowed (e.g. language tags). If I've missed a permutation, or you'd like a platform supported, feel free to file an issue in the GitHub, or reach out to me at `@enonibobble` on Discord.
 
 - MangaDex
   - `mangadex.org/title/[ID]`
