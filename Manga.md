@@ -4,6 +4,8 @@ Most of the manga command is pretty self-explanatory, so i'll keep this page sho
 
 ## Supported URLs
 
+The listed URLs are not exhaustive, most standard permutations should be allowed (e.g. language tags). If I've missed one, feel free to file an issue in the GitHub, or reach out to me at `@enonibobble` on Discord.
+
 - MangaDex
   - `mangadex.org/title/[ID]`
 - Imgur
@@ -31,6 +33,7 @@ Most of the manga command is pretty self-explanatory, so i'll keep this page sho
   - Chapter field specifies which Xkcd comic to use. 
   - The chapters `latest` and `random` also work.
 - Pixiv
-  - `pixiv.net/en/artworks/[ID]`
+  - `pixiv.net/artworks/[ID]`
+  - phixiv links are also accepted (e.g.`phixiv.net/artworks/[ID]`)
 - Internal schema
   - `[Platform]/[Series]`
