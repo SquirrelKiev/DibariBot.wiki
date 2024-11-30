@@ -34,7 +34,7 @@ The template is the string the regex is tested against. Before testing, the foll
 Any .NET-supported regex should be supported. The default flags are `IgnoreCase` (`/i`). The flags are currently not editable by server mods/admins. 
 (If you think a flag should be on or can think of a case where editable flags would be useful/needed, please open a GitHub issue!)
 
-Every filters' combined runtime can be no longer than (by default) **250ms**. This is to (hopefully) prevent abuse. (This limit is configurable in the instance's config).
+Every filters' combined runtime can be no longer than (by default) **250ms**. This is to (hopefully) prevent abuse. (If you are running your own instance of Dibari, this limit is configurable in the instance's config).
 
 ## Filter type and Channel scope
 
